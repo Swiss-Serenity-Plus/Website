@@ -7,7 +7,7 @@ const LOGO_URL = "https://pub-b61ce5a39cc042cabc94943b3c8f74b4.r2.dev/photos-sit
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
-  title: "Swiss Serenity Plus ⎜ Bras droit externalisé en Suisse romande",
+  title: "Swiss Serenity Plus® Tiers de confiance pour les particuliers et les entreprises",
   description: "Offrez à vos salariés plus qu’une écoute : un tiers de confiance qui fait leurs démarches à leur place. Réduisez l’absentéisme et la charge mentale.",
   icons: {
     icon: [{ url: LOGO_URL, type: "image/png" }],
@@ -16,13 +16,13 @@ export const metadata: Metadata = {
   },
   openGraph: {
     ...OG_DEFAULTS,
-    title: "Swiss Serenity Plus ⎜ Bras droit externalisé en Suisse romande",
+    title: "Swiss Serenity Plus® Tiers de confiance pour les particuliers et les entreprises",
     description: "Offrez à vos salariés plus qu’une écoute : un tiers de confiance qui fait leurs démarches à leur place. Réduisez l’absentéisme et la charge mentale.",
     url: SITE_URL,
   },
   twitter: {
     card: "summary_large_image",
-    title: "Swiss Serenity Plus ⎜ Bras droit externalisé en Suisse romande",
+    title: "Swiss Serenity Plus® Tiers de confiance pour les particuliers et les entreprises",
     description: "Offrez à vos salariés plus qu’une écoute : un tiers de confiance qui fait leurs démarches à leur place. Réduisez l’absentéisme et la charge mentale.",
   },
 };
@@ -32,7 +32,7 @@ const jsonLd = {
   "@type": ["LocalBusiness", "ProfessionalService"],
   "@id": `${SITE_URL}/#business`,
   "name": "Swiss Serenity Plus",
-  "alternateName": "Bras droit business externalisé",
+  "alternateName": "Tiers de confiance pour les particuliers et les entreprises",
   "image": OG_IMAGE.url,
   "logo": {
     "@type": "ImageObject",
@@ -86,7 +86,7 @@ const jsonLd = {
       { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Accompagnement particuliers",  "url": `${SITE_URL}/particuliers/accompagnement-administratif` } },
     ],
   },
-  "description": "Bras droit business et commercial externalisé pour dirigeants de PME et particuliers en Suisse romande. Office management stratégique depuis Sion, Valais.",
+  "description": "Offrez à vos salariés plus qu’une écoute : un tiers de confiance qui fait leurs démarches à leur place. Réduisez l’absentéisme et la charge mentale.",
 };
 
 const websiteJsonLd = {
